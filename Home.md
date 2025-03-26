@@ -1,5 +1,5 @@
-# Welcome to the GoScratch wiki!
+# Welcome to the Opticode wiki!
 
-In this wiki I will list every detail you would need to know about GoScratch!
+This wiki will list every detail you will need to know about Opticode!
 
 Coming soon...
